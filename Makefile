@@ -72,7 +72,7 @@ LDFLAGS := -lreadline $(LDF)
 all: $(NAME)
 
 $(NAME): $(OBJ)
-	$(CC) $(LDFLAGS) $^ -o $@
+	$(CC) $^ -o $@ $(LDFLAGS)
 
 obj:
 	mkdir -p obj

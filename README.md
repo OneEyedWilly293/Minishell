@@ -2,6 +2,8 @@
 
 Our own Unix shell, written in C as a team of two. A Hive Helsinki (42 network) project.
 
+![Demo: variables, quotes, a pipe into a file, a here document and exit codes in minishell](docs/demo.gif)
+
 ```
 minishell$ echo "hello $USER" | tr a-z A-Z > out.txt
 minishell$ cat << EOF | wc -l
